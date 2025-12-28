@@ -1,0 +1,6 @@
+timm
+gradio==3.0.24
+torch
+albumentations
+opencv-python
+numpy
